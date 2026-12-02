@@ -1,7 +1,35 @@
 # 👨‍💻 Developer Portfolio
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:242938,50:343F59,100:242938&text=donivanovich&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=GenAI%20%7C%20Software%20Developer&descSize=15&descAlignY=65" width="100%" /></p>
-<p align="center"><a href="https://github.com/donivanovich"><img src="https://img.shields.io/badge/GitHub-donivanovich-242938?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://www.linkedin.com/in/ivan-kosolovskyy-fetsyk-b24325222/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://www.credly.com/users/donivanovich"><img src="https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white" /></a></p>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:242938,50:343F59,100:242938&text=donivanovich&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=GenAI%20%7C%20Software%20Developer&descSize=15&descAlignY=65"
+    width="100%"
+    alt="donivanovich - GenAI | Software Developer"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/donivanovich">
+    <img
+      src="https://img.shields.io/badge/GitHub-donivanovich-242938?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
+  </a>
+
+  <a href="https://www.linkedin.com/in/ivan-kosolovskyy-fetsyk-b24325222/">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
+
+  <a href="https://www.credly.com/users/donivanovich">
+    <img
+      src="https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white"
+      alt="Credly Certifications"
+    />
+  </a>
+</p>
 
 ---
 
@@ -87,16 +115,47 @@
 
 ## 🏆 Certifications & Badges
 
-<p align="center"><a href="https://www.credly.com/users/donivanovich"><img src="https://img.shields.io/badge/VIEW%20ALL%20CREDENTIALS-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" /></a></p>
-<p align="center"><img src="./assets/badges/aws-academy-graduate-cloud-architecting-training-ba.png" width="105" alt="AWS Academy Graduate Cloud Architecting Training" /> <img src="./assets/badges/unity-certified-user-programmer.png" width="105" alt="Unity Certified User Programmer" /> <img src="./assets/badges/artificial-intelligence-fundamentals.png" width="105" alt="Artificial Intelligence Fundamentals" /> <img src="./assets/badges/ai-fundamentals-with-ibm-skillsbuild.png" width="105" alt="AI Fundamentals with IBM SkillsBuild" /> <img src="./assets/badges/ai-skills-fest-2026.png" width="105" alt="AI Skills Fest 2026" /></p>
-<p align="center"><img src="./assets/badges/pearson_inf-301_as.png" width="105" alt="Pearson INF-301" /> <img src="./assets/badges/pearson_inf-302_as.png" width="105" alt="Pearson INF-302" /> <img src="./assets/badges/pearson_inf-303_as.png" width="105" alt="Pearson INF-303" /></p>
-<p align="center"><img src="./assets/badges/html-essentials.png" width="105" alt="HTML Essentials" /> <img src="./assets/badges/css-essentials.png" width="105" alt="CSS Essentials" /> <img src="./assets/badges/javascript-essentials-1.png" width="105" alt="JavaScript Essentials 1" /> <img src="./assets/badges/javascript-essentials-2.png" width="105" alt="JavaScript Essentials 2" /> <img src="./assets/badges/python-essentials-1.1.png" width="105" alt="Python Essentials 1.1" /> <img src="./assets/badges/python-essentials-2.png" width="105" alt="Python Essentials 2" /></p>
-<p align="center"><img src="./assets/badges/english-for-it-1.png" width="105" alt="English for IT 1" /> <img src="./assets/badges/english-for-it-2.png" width="105" alt="English for IT 2" /> <img src="./assets/badges/english-for-it-advice-and-time.png" width="105" alt="English for IT Advice and Time" /></p>
-<p align="center"><img src="./assets/badges/Red_Hat_Training__Getting_Started_with_Linux_Fundamentals.png" width="105" alt="Red Hat Linux Fundamentals RH104" /> <img src="./assets/badges/red-hat-system-administration-i-rh124-rha-ver-8-2.png" width="105" alt="Red Hat System Administration I RH124" /> <img src="./assets/badges/linux-unhatched.png" width="105" alt="Linux Unhatched" /></p>
+
+<p align="center">
+  <a href="https://www.credly.com/users/donivanovich">
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20CREDENTIALS-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View all credentials on Credly" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/badges/aws-academy-graduate-cloud-architecting-training-ba.png" width="105" alt="AWS Academy Graduate Cloud Architecting Training" />
+  <img src="./assets/badges/unity-certified-user-programmer.png" width="105" alt="Unity Certified User Programmer" />
+  <img src="./assets/badges/artificial-intelligence-fundamentals.png" width="105" alt="Artificial Intelligence Fundamentals" />
+  <img src="./assets/badges/ai-fundamentals-with-ibm-skillsbuild.png" width="105" alt="AI Fundamentals with IBM SkillsBuild" />
+  <img src="./assets/badges/ai-skills-fest-2026.png" width="105" alt="AI Skills Fest 2026" />
+</p>
+
+<p align="center">
+  <img src="./assets/badges/pearson_inf-301_as.png" width="105" alt="Pearson INF-301" />
+  <img src="./assets/badges/pearson_inf-302_as.png" width="105" alt="Pearson INF-302" />
+  <img src="./assets/badges/pearson_inf-303_as.png" width="105" alt="Pearson INF-303" />
+  <img src="./assets/badges/html-essentials.png" width="105" alt="HTML Essentials" />
+  <img src="./assets/badges/css-essentials.png" width="105" alt="CSS Essentials" />
+  <img src="./assets/badges/javascript-essentials-1.png" width="105" alt="JavaScript Essentials 1" />
+  <img src="./assets/badges/javascript-essentials-2.png" width="105" alt="JavaScript Essentials 2" />
+  <img src="./assets/badges/python-essentials-1.1.png" width="105" alt="Python Essentials 1.1" />
+  <img src="./assets/badges/python-essentials-2.png" width="105" alt="Python Essentials 2" />
+</p>
+
+<p align="center">
+  <img src="./assets/badges/Red_Hat_Training__Getting_Started_with_Linux_Fundamentals.png" width="105" alt="Red Hat Linux Fundamentals RH104" />
+  <img src="./assets/badges/red-hat-system-administration-i-rh124-rha-ver-8-2.png" width="105" alt="Red Hat System Administration I RH124" />
+  <img src="./assets/badges/linux-unhatched.png" width="105" alt="Linux Unhatched" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center"><img src="https://github.pumbas.net/api/contributions/donivanovich" alt="GitHub Contributions" width="100%" /></p>
-<p align="center"><img src="https://gh-stats.deoxy.dev/api/top-langs/?username=donivanovich&layout=compact&theme=dark" alt="Most Used Languages" /></p>
+<p align="center">
+  <img src="https://github.pumbas.net/api/contributions/donivanovich" alt="GitHub Contributions" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://gh-stats.deoxy.dev/api/top-langs/?username=donivanovich&layout=compact&theme=dark" alt="Most Used Languages" />
+</p>
