@@ -96,7 +96,7 @@
 
 ---
 
-## 🌐 Connect With Me
+## 📊 GitHub Statistics
 
-<p align="center"><a href="https://github.com/donivanovich"><img src="./assets/technologies/github.svg" width="43" height="43" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/ivan-kosolovskyy-fetsyk-b24325222/"><img src="./assets/technologies/linkedin.svg" width="43" height="43" alt="LinkedIn" /></a> <a href="https://www.credly.com/users/donivanovich"><img src="./assets/technologies/credly.svg" width="43" height="43" alt="Credly" /></a></p>
-<p align="center"><sub>Building, learning and exploring new technologies.</sub></p>
+<p align="center"><img src="https://github.pumbas.net/api/contributions/donivanovich" alt="GitHub Contributions" width="100%" /></p>
+<p align="center"><img src="https://gh-stats.deoxy.dev/api/top-langs/?username=donivanovich&layout=compact&theme=dark" alt="Most Used Languages" /></p>
