@@ -12,7 +12,7 @@
   <img src="./assets/technologies/lovable.svg" width="43" height="43" alt="Lovable" title="Lovable" />
   <img src="./assets/technologies/claude.svg" width="43" height="43" alt="Claude" title="Claude" />
   <img src="./assets/technologies/gemini.svg" width="43" height="43" alt="Gemini" title="Gemini" />
-  <img src="./assets/technologies/deepseek.svg" width="43" height="43" alt="DeepSeek" title="DeepSeek" />
+  <img src="./assets/technologies/deepseek.png" width="43" height="43" alt="DeepSeek" title="DeepSeek" />
   <img src="./assets/technologies/perplexity.svg" width="43" height="43" alt="Perplexity" title="Perplexity" />
   <img src="./assets/technologies/ollama.svg" width="43" height="43" alt="Ollama" title="Ollama" />
   <img src="./assets/technologies/cursor.svg" width="43" height="43" alt="Cursor" title="Cursor" />
@@ -43,6 +43,7 @@
   <img src="./assets/technologies/kotlin.svg" width="43" height="43" alt="kotlin" title="kotlin" />
   <img src="./assets/technologies/c.svg" width="43" height="43" alt="c" title="c" />
   <img src="./assets/technologies/cpp.svg" width="43" height="43" alt="cpp" title="cpp" />
+  <img src="./assets/technologies/dev-cpp.png" width="43" height="43" alt="Dev-C++" title="Dev-C++" />
   <img src="./assets/technologies/solidity.svg" width="43" height="43" alt="solidity" title="solidity" />
   <img src="./assets/technologies/mongodb.svg" width="43" height="43" alt="mongodb" title="mongodb" />
   <img src="./assets/technologies/prisma.svg" width="43" height="43" alt="prisma" title="prisma" />
