@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <title>Windows</title>
   <rect width="64" height="64" rx="14" fill="#242938"/>
-  <svg x="12" y="12" width="40" height="40" viewBox="0 0 24 24" fill="#0078D4" color="#0078D4" preserveAspectRatio="xMidYMid meet">
+  <svg x="16" y="16" width="32" height="32" viewBox="0 0 24 24" fill="#0078D4" color="#0078D4" preserveAspectRatio="xMidYMid meet">
     <title xmlns="http://www.w3.org/2000/svg">Windows</title><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623" xmlns="http://www.w3.org/2000/svg" />
   </svg>
 </svg>
