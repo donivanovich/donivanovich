@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#242938"/>
+  <svg x="8" y="10" width="48" height="44" viewBox="0 0 560 511" preserveAspectRatio="xMidYMid meet">
+    <title>Vitest</title>
+    <path fill="#78a915" d="M26 213c7-8 20-9 28-1l225 224 225-224c8-8 21-8 29 0 8 8 8 21 0 29L294 480c-8 8-21 8-29 0L26 242c-8-8-8-21 0-29Z"/>
+    <path fill="#b7cd83" d="M26 213c7-8 20-9 28-1l115 115-29 29L26 242c-8-8-8-21 0-29Z"/>
+    <path fill="#ffc72c" d="M323 7c7-10 22-7 22 6l-7 104 79 19c13 3 17 14 9 25L283 345c-8 11-20 8-19-6l6-100-86-20c-12-3-15-13-7-23L323 7Z"/>
+  </svg>
+</svg>

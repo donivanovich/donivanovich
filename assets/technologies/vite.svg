@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#242938"/>
+  <svg x="9" y="9" width="46" height="46" viewBox="0 0 224 224" preserveAspectRatio="xMidYMid meet">
+    <title>Vite</title>
+    <defs>
+      <linearGradient id="vite-v" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#41d1ff"/>
+        <stop offset="1" stop-color="#bd34fe"/>
+      </linearGradient>
+      <linearGradient id="vite-bolt" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff24a"/>
+        <stop offset="1" stop-color="#ffbf00"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#vite-v)" d="M13 44 14 42 79 55 82 18Q82 12 88 11L143 2Q150 1 148 8L141 52 210 42Q217 41 216 48L121 211Q117 218 112 218T103 211L7 51Q4 47 7 44 9 42 13 44Z"/>
+    <path fill="url(#vite-bolt)" d="m82 17 81-17-14 48 29-8-65 137 11-80-48 9 6-53-24 5 24-41Z"/>
+  </svg>
+</svg>

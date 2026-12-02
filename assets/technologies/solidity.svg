@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#242938"/>
+  <svg x="15" y="7" width="34" height="50" viewBox="0 0 180 280" preserveAspectRatio="xMidYMid meet">
+    <title>Solidity</title>
+    <path fill="#161616" d="M45 0 0 80h90L45 0Z"/>
+    <path fill="#333" d="M45 0h89L90 80 45 0Z"/>
+    <path fill="#666" d="m134 0 46 80H90l44-80Z"/>
+    <path fill="#333" d="M0 80h90l-45 80L0 80Z"/>
+    <path fill="#111" d="m90 200 45-80 45 80H90Z"/>
+    <path fill="#666" d="M0 200h90l-45 80L0 200Z"/>
+    <path fill="#444" d="m45 280 45-80 45 80H45Z"/>
+    <path fill="#171717" d="M90 200h90l-45 80-45-80Z"/>
+  </svg>
+</svg>
