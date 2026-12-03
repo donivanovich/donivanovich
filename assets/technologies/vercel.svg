@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <rect x="0" y="0" width="64" height="64" rx="14" fill="#242938"/>
   <rect x="10" y="10" width="44" height="44" rx="9" fill="#000000"/>
-  <svg x="21" y="21" width="22" height="22" viewBox="0 0 24 24" color="#FFFFFF" fill="#FFFFFF" preserveAspectRatio="xMidYMid meet">
-    <title xmlns="http://www.w3.org/2000/svg">Vercel</title><path d="m12 1.608 12 20.784H0Z" xmlns="http://www.w3.org/2000/svg" />
+  <svg x="12" y="12" width="40" height="40" viewBox="0 0 24 24" color="#FFFFFF" fill="#FFFFFF" preserveAspectRatio="xMidYMid meet">
+    <title xmlns="http://www.w3.org/2000/svg">Vercel</title><path d="m12 1.608 12 20.784H0Z" transform="translate(4.2 4.2) scale(.65)" xmlns="http://www.w3.org/2000/svg" />
   </svg>
 </svg>

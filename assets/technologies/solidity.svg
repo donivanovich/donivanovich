@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#242938"/>
-  <svg x="15" y="7" width="34" height="50" viewBox="0 0 180 280" preserveAspectRatio="xMidYMid meet">
+  <svg x="12" y="12" width="40" height="40" viewBox="0 0 180 280" preserveAspectRatio="xMidYMid meet">
     <title>Solidity</title>
     <path fill="#161616" d="M45 0 0 80h90L45 0Z"/>
     <path fill="#333" d="M45 0h89L90 80 45 0Z"/>
