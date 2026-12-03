@@ -35,6 +35,7 @@
 
 <p align="center">
   <img src="./assets/technologies/windows.svg" width="43" height="43" alt="windows" title="windows" />
+  <img src="./assets/technologies/markdown.png" width="43" height="43" alt="Markdown" title="Markdown" />
   <img src="./assets/technologies/github.svg" width="43" height="43" alt="github" title="github" />
   <img src="./assets/technologies/tanstack.svg" width="43" height="43" alt="tanstack" title="tanstack" />
   <img src="./assets/technologies/notion.svg" width="43" height="43" alt="Notion" title="Notion" />
